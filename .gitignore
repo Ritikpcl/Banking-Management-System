@@ -1,0 +1,7 @@
+# compiled binaries
+*.exe
+*.out
+
+# OS / sync metadata
+desktop.ini
+.DS_Store
